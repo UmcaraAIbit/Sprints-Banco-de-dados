@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — SaborLocal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6f7ab45a6f6b74ce===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#003A3E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F5257',
+        'on-primary-container': '#C6FAFF',
+        'secondary': '#AB3425',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDEA',
+        'on-secondary-container': '#680200',
+        'tertiary': '#50290C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE4',
+        'on-tertiary-container': '#4D2609',
+        'success': '#146C43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1E7DD',
+        'on-success-container': '#0A3622',
+        'warning': '#995400',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3CD',
+        'on-warning-container': '#663800',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F5FAF7',
+        'on-background': '#171D1B',
+        'surface': '#F5FAF7',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F5F2',
+        'surface-container': '#EAEFEC',
+        'surface-container-high': '#E4E9E6',
+        'surface-container-highest': '#DEE4E1',
+        'on-surface': '#171D1B',
+        'surface-variant': '#DBE4E5',
+        'on-surface-variant': '#404849',
+        'outline': '#707979',
+        'outline-variant': '#BFC8C9',
+        'inverse-surface': '#2C3230',
+        'inverse-on-surface': '#EDF2EF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Work+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between px-gutter-lg py-gutter-xl">
+    <header class="mx-auto w-full max-w-5xl flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="flex h-9 w-9 items-center justify-center rounded bg-primary text-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant</span>
+        </div>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">SaborLocal</span>
+      </div>
+      <div class="flex items-center gap-2 rounded-full bg-surface-container-low px-3 py-1.5 border border-outline-variant">
+        <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">shield</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Sessão protegida</span>
+      </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-md my-auto py-gutter-xl">
+      <section class="rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-1.5">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+            Entrar na sua conta
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Acesse para fazer pedidos ou gerenciar a fila da cozinha.
+          </p>
+        </div>
+
+        <form class="flex flex-col gap-gutter-md" onsubmit="return false;">
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">E-mail</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined pointer-events-none absolute left-3 text-[18px] text-on-surface-variant" aria-hidden="true">mail</span>
+              <input type="email" value="mariana.costa@saborlocal.com.br" placeholder="nome@empresa.com.br" inputmode="email" autocomplete="email" class="w-full rounded border border-outline-variant bg-surface-container-lowest py-2.5 pl-10 pr-3.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+            </div>
+          </label>
+
+          <!-- COMPONENT: input-field-text -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Senha</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Mínimo 8 caracteres</span>
+            </div>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined pointer-events-none absolute left-3 text-[18px] text-on-surface-variant" aria-hidden="true">lock</span>
+              <input type="password" value="••••••••••••" placeholder="Digite sua senha" autocomplete="current-password" class="w-full rounded border border-outline-variant bg-surface-container-lowest py-2.5 pl-10 pr-10 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+              <button type="button" aria-label="Mostrar senha" class="absolute right-3 text-on-surface-variant hover:text-on-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <div class="flex items-center justify-between pt-1">
+            <label class="inline-flex items-center gap-2 text-body-sm text-on-surface-variant cursor-pointer">
+              <input type="checkbox" checked class="rounded-sm border-outline-variant text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Manter sessão ativa nesta aba</span>
+            </label>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="mt-2 inline-flex w-full items-center justify-center gap-2 rounded bg-primary px-5 py-2.5 text-on-primary transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Entrar na conta</span>
+          </button>
+        </form>
+
+        <div class="border-t border-outline-variant pt-4 flex items-center justify-between">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ainda não tem cadastro?</span>
+          <a href="#registrar" data-design-text-token="label-lg" class="font-label text-label-lg text-primary hover:underline">
+            Criar conta
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mx-auto w-full max-w-5xl flex items-center justify-between text-on-surface-variant">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm">SaborLocal Delivery · Autenticação via token em memória e cookie HttpOnly</span>
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">v1.0.0</span>
+    </footer>
+  </div>
+
+
+</body></html>

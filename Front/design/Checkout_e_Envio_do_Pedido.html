@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout e Envio do Pedido — SaborLocal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6f7ab45a6f6b74ce===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#003A3E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F5257',
+        'on-primary-container': '#C6FAFF',
+        'secondary': '#AB3425',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDEA',
+        'on-secondary-container': '#680200',
+        'tertiary': '#50290C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE4',
+        'on-tertiary-container': '#4D2609',
+        'success': '#146C43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1E7DD',
+        'on-success-container': '#0A3622',
+        'warning': '#995400',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3CD',
+        'on-warning-container': '#663800',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F5FAF7',
+        'on-background': '#171D1B',
+        'surface': '#F5FAF7',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F5F2',
+        'surface-container': '#EAEFEC',
+        'surface-container-high': '#E4E9E6',
+        'surface-container-highest': '#DEE4E1',
+        'on-surface': '#171D1B',
+        'surface-variant': '#DBE4E5',
+        'on-surface-variant': '#404849',
+        'outline': '#707979',
+        'outline-variant': '#BFC8C9',
+        'inverse-surface': '#2C3230',
+        'inverse-on-surface': '#EDF2EF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Work+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Task Flow Contextual Header -->
+    <header class="border-b border-outline-variant bg-surface-container-lowest">
+      <div class="mx-auto max-w-5xl px-page-margin h-16 flex items-center justify-between">
+        <a href="#cardapio" class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Voltar ao cardápio</span>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Envio validado com Zod</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-5xl flex-1 px-page-margin py-gutter-xl">
+      <div class="mb-gutter-lg flex flex-col gap-1">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+          Confirmar pedido
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          Revise os itens e informe o endereço para envio ao restaurante.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-12 gap-gutter-lg items-start">
+        <!-- Left: Delivery Form -->
+        <section class="col-span-7 rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-xl">
+          <form class="flex flex-col gap-gutter-lg" onsubmit="return false;">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">
+              Dados da entrega
+            </h2>
+
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Endereço completo</span>
+              <input type="text" required value="Rua das Flores, 240 - Apto 32, Pinheiros" placeholder="Rua, número, complemento e bairro" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Mínimo de 5 caracteres</span>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Observações para a cozinha (opcional)</span>
+              <textarea rows="3" maxlength="300" placeholder="Ex.: Tocar interfone 32, sem talheres descartáveis" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">Tocar interfone 32. Sem talheres descartáveis.</textarea>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Até 300 caracteres</span>
+            </label>
+
+            <div class="rounded bg-surface-container-low p-4 flex items-start gap-3 border border-outline-variant">
+              <span class="material-symbols-outlined text-[20px] text-primary shrink-0 mt-0.5" aria-hidden="true">verified_user</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                Apenas os IDs e quantidades dos produtos são enviados na requisição. Preços, taxas e disponibilidade são conferidos no servidor.
+              </p>
+            </div>
+
+            <div class="flex items-center justify-end gap-3 pt-2">
+              <a href="#cardapio" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded border border-outline-variant bg-surface-container-lowest px-4 py-2.5 text-on-surface hover:bg-surface-container-low">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Alterar itens</span>
+              </a>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 rounded bg-primary px-6 py-2.5 text-on-primary transition-colors duration-state-change hover:bg-primary-container">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Confirmar pedido</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Right: Order Summary -->
+        <aside class="col-span-5 rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface border-b border-outline-variant pb-3">
+            Resumo dos itens
+          </h2>
+
+          <ul class="divide-y divide-outline-variant">
+            <li class="py-3 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCD31V8nc727fh7_mWBvc1lfdSebsmpwMkMIAEfrebEhl5lX5tjCP2nEWbXSlyVPIV7_nHxD5bzAeEVIHGMILfd85B6jaikyMIikwwOoXRsF-CJpju8oz5UwqXCdy147d4_Tyme-6GCAyMXlOvI0LSqZ21hclIMWFTsAAVXnHUUPARWwD_Mzhgzn09mrkTpiGY2m9jqpE4BbyU4aFfb9IWhUSeOhO_0PpUamg6Ujw96OZStg3hBuWFbxY" alt="Bowl Salmão Grelhado" class="h-12 w-12 rounded object-cover" data-stitch-original-src="a4806d6efc89762f===../../images/dish_salmon_bowl.jpg">
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">1x Bowl Salmão Grelhado</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">25 min</span>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">R$ 48,90</span>
+            </li>
+
+            <li class="py-3 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwGaVE64xaz_2IpB7q27fGLshfkFxp2GxMsDLz5DZn2AkCypAuX5oO1ROhzvowI6kzJi41T8zpt0lwNlmD_jhl1LI8s32Dzu5Fv3TKhUkquR54ndkJQQKOyQ0V7YcN6nx_bYB-blZ9WYVMbF1ebUWqQlPsXLubrOZazWfD4JfLnR7ePPy_sENOHPozYZtA4moIYE9r1rhLJNuajlbk9ICFbDHnp8LUl_6iwStSAWinDvBBVeV2OEXwVH8" alt="Suco Verde 300ml" class="h-12 w-12 rounded object-cover" data-stitch-original-src="9815f5d0d2e812b9===../../images/dish_green_juice.jpg">
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">2x Suco Verde 300ml</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">10 min</span>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">R$ 29,00</span>
+            </li>
+          </ul>
+
+          <div class="border-t border-outline-variant pt-4 flex flex-col gap-2">
+            <div class="flex items-center justify-between text-on-surface-variant">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Subtotal estimado</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">R$ 77,90</span>
+            </div>
+            <div class="flex items-center justify-between text-on-surface-variant">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Previsão de entrega</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md">30–40 min</span>
+            </div>
+            <div class="flex items-center justify-between border-t border-outline-variant pt-3 text-on-surface">
+              <span data-design-text-token="title-md" class="font-body text-title-md">Total estimado</span>
+              <span data-design-text-token="headline-md" class="font-mono text-headline-md tabular-nums">R$ 77,90</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

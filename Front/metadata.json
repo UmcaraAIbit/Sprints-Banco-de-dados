@@ -1,0 +1,6 @@
+{
+  "name": "SaborLocal",
+  "description": "Plataforma de delivery local com catálogo, carrinho, checkout validado com Zod e painel administrativo de pedidos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

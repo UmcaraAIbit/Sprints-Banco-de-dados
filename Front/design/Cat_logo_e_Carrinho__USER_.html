@@ -1,0 +1,404 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo e Carrinho — SaborLocal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6f7ab45a6f6b74ce===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#003A3E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F5257',
+        'on-primary-container': '#C6FAFF',
+        'secondary': '#AB3425',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDEA',
+        'on-secondary-container': '#680200',
+        'tertiary': '#50290C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE4',
+        'on-tertiary-container': '#4D2609',
+        'success': '#146C43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1E7DD',
+        'on-success-container': '#0A3622',
+        'warning': '#995400',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3CD',
+        'on-warning-container': '#663800',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F5FAF7',
+        'on-background': '#171D1B',
+        'surface': '#F5FAF7',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F5F2',
+        'surface-container': '#EAEFEC',
+        'surface-container-high': '#E4E9E6',
+        'surface-container-highest': '#DEE4E1',
+        'on-surface': '#171D1B',
+        'surface-variant': '#DBE4E5',
+        'on-surface-variant': '#404849',
+        'outline': '#707979',
+        'outline-variant': '#BFC8C9',
+        'inverse-surface': '#2C3230',
+        'inverse-on-surface': '#EDF2EF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Work+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared App Shell Header -->
+    <header class="sticky top-0 z-20 border-b border-outline-variant bg-surface-container-lowest">
+      <div class="mx-auto max-w-7xl px-page-margin h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-8">
+          <a href="#cardapio" class="flex items-center gap-2.5">
+            <div class="flex h-9 w-9 items-center justify-center rounded bg-primary text-on-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant</span>
+            </div>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">SaborLocal</span>
+          </a>
+
+          <nav aria-label="Navegação principal" class="flex items-center gap-6">
+            <a href="#cardapio" data-design-text-token="label-lg" class="font-label text-label-lg text-primary border-b-2 border-primary py-5">
+              Cardápio
+            </a>
+            <a href="#meus-pedidos" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface py-5">
+              Meus pedidos
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2 rounded-full bg-surface-container-low px-3 py-1.5 border border-outline-variant">
+            <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">person</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Mariana Costa</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">· USER</span>
+          </div>
+
+          <button type="button" class="inline-flex items-center gap-1.5 rounded border border-outline-variant bg-surface-container-lowest px-3 py-1.5 text-on-surface-variant transition-colors duration-state-change hover:bg-surface-container-low hover:text-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Sair</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content: 8-col Catalog + 4-col Sticky Cart -->
+    <main class="mx-auto w-full max-w-7xl flex-1 px-page-margin py-gutter-xl">
+      <div class="grid grid-cols-12 gap-gutter-lg items-start">
+        <!-- Left: Catalog -->
+        <section class="col-span-8 flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+                Cardápio de hoje
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Pratos preparados na hora com entrega estimada de 25 a 40 minutos.
+              </p>
+            </div>
+
+            <!-- Search bar -->
+            <div class="relative w-72">
+              <span class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant" aria-hidden="true">search</span>
+              <input type="search" placeholder="Buscar prato..." aria-label="Buscar prato" class="w-full rounded border border-outline-variant bg-surface-container-lowest py-2 pl-10 pr-3.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+            </div>
+          </div>
+
+          <!-- Category filter chips -->
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Categorias">
+            <button type="button" role="tab" aria-selected="true" class="rounded-full bg-primary px-4 py-1.5 text-on-primary">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Todos (6)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="rounded-full border border-outline-variant bg-surface-container-lowest px-4 py-1.5 text-on-surface-variant hover:bg-surface-container-low">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Bowls &amp; Pratos</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="rounded-full border border-outline-variant bg-surface-container-lowest px-4 py-1.5 text-on-surface-variant hover:bg-surface-container-low">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Pizzas &amp; Burgers</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="rounded-full border border-outline-variant bg-surface-container-lowest px-4 py-1.5 text-on-surface-variant hover:bg-surface-container-low">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Sobremesas &amp; Bebidas</span>
+            </button>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+            <!-- Card 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCD31V8nc727fh7_mWBvc1lfdSebsmpwMkMIAEfrebEhl5lX5tjCP2nEWbXSlyVPIV7_nHxD5bzAeEVIHGMILfd85B6jaikyMIikwwOoXRsF-CJpju8oz5UwqXCdy147d4_Tyme-6GCAyMXlOvI0LSqZ21hclIMWFTsAAVXnHUUPARWwD_Mzhgzn09mrkTpiGY2m9jqpE4BbyU4aFfb9IWhUSeOhO_0PpUamg6Ujw96OZStg3hBuWFbxY" alt="Bowl Salmão Grelhado com arroz gohan e abacate" class="h-44 w-full object-cover" data-stitch-original-src="a4806d6efc89762f===../../images/dish_salmon_bowl.jpg">
+                <div class="p-4 flex flex-col gap-1.5">
+                  <header class="flex items-start justify-between gap-2">
+                    <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Bowl Salmão Grelhado</h2>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">R$ 48,90</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Arroz gohan, salmão selado, abacate, edamame e gergelim tostado.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">25 min</span>
+                <button type="button" class="inline-flex items-center gap-1.5 rounded bg-primary px-3.5 py-2 text-on-primary transition-colors duration-state-change hover:bg-primary-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrALfTPqLVs48jXVFY0tn5S8J4n87XPI1NVgiWAC7NkOhK2MPwLAnHWyd8oU84UMIY-JuW1NHePdQXKzphQ5B4StxDxuaWFZ_ddGmatKl8H0ihIwj2skgQpdz3RaOVmh4FiivLy0XpHF75CLdtK2bIsyruEIDdvcGh8EgoBd1GNmbYJZdUTWteXa1Ck9ucFpURmiIyhlc3Yb2E7au397lLWpYb1F68Dr-6KFbuQeC7o8RBRL0CZEvp7zfcPvL42UUNo" alt="Pizza Margherita Artesanal com manjericão fresco" class="h-44 w-full object-cover" data-stitch-original-src="854a3ab278be11df===../../images/dish_margherita_pizza.jpg">
+                <div class="p-4 flex flex-col gap-1.5">
+                  <header class="flex items-start justify-between gap-2">
+                    <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Pizza Margherita</h2>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">R$ 56,00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Massa de fermentação natural 48h, tomate San Marzano e mozzarella fresca.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">35 min</span>
+                <button type="button" class="inline-flex items-center gap-1.5 rounded bg-primary px-3.5 py-2 text-on-primary transition-colors duration-state-change hover:bg-primary-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBq6qcaNK-ipqSD5nMqVwpGJgXvBDiQJjgHKexKt6w-OgSyIgU7wl0Dl7hdEqVtRtKT7kdRDCfMEQ7lYD-97yawmStIeTLfxijDWpd7_I5POywx96V4WB6Om5rBChSDlMFE8JimSmi2HXNPnVSh8Se_8_txYUdjyKrJFmXlFp5USafRZZNNfkaRCnV5WYBrCB1LaIDNImPovovNmOV67Cq57FLGjB6XnwcuCuu41pDEnGUcQ2gzobRfUUP2_A" alt="Duplo Smash Burger com queijo cheddar e pão brioche" class="h-44 w-full object-cover" data-stitch-original-src="a9f2813426aa4cb4===../../images/dish_smash_burger.jpg">
+                <div class="p-4 flex flex-col gap-1.5">
+                  <header class="flex items-start justify-between gap-2">
+                    <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Duplo Smash Brioche</h2>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">R$ 39,50</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Dois blends bovinos 90g, cheddar maturado e cebola caramelizada.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">25 min</span>
+                <button type="button" class="inline-flex items-center gap-1.5 rounded bg-primary px-3.5 py-2 text-on-primary transition-colors duration-state-change hover:bg-primary-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgR8KietbCZ2T-9zg-LU9duUTDJ8vTtxOnoM3bRq9UnUTj7taG5nBRe0p8KHDNfaUfk_NKqS7-sCWwdlNrvJRrmBLapPnT_vtSbMP91FdHggp6dY28SiiJAIh3V9cSJlVB5DctYzWiokCS4bMBub9c8k2-uYfMkPFPXReCBefspi9b5PmeakQrMDNR68URkvqvFAtz2xEVaca7RINpVg9WvzKtHUoSLKR828-WQY5Jxyy_jHjQsoOK6LPF_Qwj" alt="Risoto de Cogumelos Frescos com parmesão" class="h-44 w-full object-cover" data-stitch-original-src="9002e0f133dc2b46===../../images/dish_risotto_funghi.jpg">
+                <div class="p-4 flex flex-col gap-1.5">
+                  <header class="flex items-start justify-between gap-2">
+                    <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Risoto de Funghi</h2>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">R$ 52,00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Arroz arbóreo, mix de cogumelos salteados, tomilho e grana padano.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">30 min</span>
+                <button type="button" class="inline-flex items-center gap-1.5 rounded bg-primary px-3.5 py-2 text-on-primary transition-colors duration-state-change hover:bg-primary-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 5 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-Wg7EJMY4EDFutXI6rvCbe-tfUp7dKxQ3V_bAKHV2O74UnOnjWbqb3YAqfL00F45q8Lu3LXB-_tPhRGIemX0Ir3SL_XzsT9btYDDPdP4vBI4-aQGk8qHlA-fJ_htZfLVlWKA4KLW0GtoceDnpKsVQJufwtmzXlA18WHvsW0Ms0RkgrAqq7JoaWNQvyw-1-FmMNfFwivS2-5d5PoLilPTU5CYoLhd9XEa8heh0JCqJT0zK3egbWY12" alt="Tiramisù Clássico polvilhado com cacau" class="h-44 w-full object-cover" data-stitch-original-src="f48dd8e085cd5780===../../images/dish_tiramisu.jpg">
+                <div class="p-4 flex flex-col gap-1.5">
+                  <header class="flex items-start justify-between gap-2">
+                    <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Tiramisù Clássico</h2>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">R$ 26,00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Creme de mascarpone, biscoito embebido em espresso e cacau 70%.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">15 min</span>
+                <button type="button" class="inline-flex items-center gap-1.5 rounded bg-primary px-3.5 py-2 text-on-primary transition-colors duration-state-change hover:bg-primary-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 6 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwGaVE64xaz_2IpB7q27fGLshfkFxp2GxMsDLz5DZn2AkCypAuX5oO1ROhzvowI6kzJi41T8zpt0lwNlmD_jhl1LI8s32Dzu5Fv3TKhUkquR54ndkJQQKOyQ0V7YcN6nx_bYB-blZ9WYVMbF1ebUWqQlPsXLubrOZazWfD4JfLnR7ePPy_sENOHPozYZtA4moIYE9r1rhLJNuajlbk9ICFbDHnp8LUl_6iwStSAWinDvBBVeV2OEXwVH8" alt="Suco Verde Prensado em garrafa de vidro" class="h-44 w-full object-cover" data-stitch-original-src="9815f5d0d2e812b9===../../images/dish_green_juice.jpg">
+                <div class="p-4 flex flex-col gap-1.5">
+                  <header class="flex items-start justify-between gap-2">
+                    <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Suco Verde 300ml</h2>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">R$ 14,50</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Maçã verde, couve, limão siciliano, gengibre e hortelã fresca.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">10 min</span>
+                <button type="button" class="inline-flex items-center gap-1.5 rounded bg-primary px-3.5 py-2 text-on-primary transition-colors duration-state-change hover:bg-primary-container">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </section>
+
+        <!-- Right: Sticky Cart Sidebar -->
+        <aside class="col-span-4 sticky top-24">
+          <div class="rounded-md border border-outline-variant bg-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between border-b border-outline-variant pb-4">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">shopping_bag</span>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Seu carrinho</h2>
+              </div>
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-secondary px-2 text-on-secondary">
+                <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">3</span>
+              </span>
+            </header>
+
+            <ul class="divide-y divide-outline-variant">
+              <li class="py-3 flex items-center justify-between gap-3">
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Bowl Salmão Grelhado</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">R$ 48,90 un.</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button type="button" aria-label="Remover uma unidade" class="inline-flex h-8 w-8 items-center justify-center rounded border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+                  </button>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums w-5 text-center">1</span>
+                  <button type="button" aria-label="Adicionar uma unidade" class="inline-flex h-8 w-8 items-center justify-center rounded border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </li>
+
+              <li class="py-3 flex items-center justify-between gap-3">
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface font-medium">Suco Verde 300ml</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">R$ 14,50 un.</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button type="button" aria-label="Remover uma unidade" class="inline-flex h-8 w-8 items-center justify-center rounded border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+                  </button>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums w-5 text-center">2</span>
+                  <button type="button" aria-label="Adicionar uma unidade" class="inline-flex h-8 w-8 items-center justify-center rounded border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </li>
+            </ul>
+
+            <div class="rounded bg-surface-container-low p-3.5 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Subtotal estimado</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">R$ 77,90</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                O valor final é recalculado e validado pelo servidor no envio.
+              </p>
+            </div>
+
+            <a href="#checkout" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex w-full items-center justify-center gap-2 rounded bg-primary px-5 py-3 text-on-primary transition-colors duration-state-change hover:bg-primary-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Ir para o checkout</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>
